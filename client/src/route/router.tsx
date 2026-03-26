@@ -1,15 +1,25 @@
 import { createBrowserRouter } from 'react-router-dom'
-import App from '../App'
-import Home from '../pages/Home'
+import About from '../pages/About'
+import Layout from '@/components/Layout'
+import Resume from '@/pages/Resume'
+import Portfolio from '@/pages/Portfolio'
 
 const router = createBrowserRouter([
   {
     path: '/',
-    element: <App />,
+    element: <Layout />,
     children: [
       {
         index: true,
-        element: <Home />,
+        element: <About />,
+      },
+      {
+        path: 'resume',
+        element: <Resume />,
+      },
+      {
+        path: 'portfolio',
+        element: <Portfolio />,
       },
     ],
   },
