@@ -1,7 +1,8 @@
 import { Outlet, useLocation } from "react-router-dom";
 import my_avatar from "../assets/my-avatar.png";
 import { ChevronDown } from "lucide-react";
-import CardTitle from "./cardTitle";
+import CardTitle from "./CardTitle";
+import NavBar from "./NavBar";
 
 const Layout = () => {
   const location = useLocation();
@@ -32,6 +33,7 @@ const Layout = () => {
           </button>
         </div>
       </aside>
+      <NavBar />
       <section className="article card">
         <CardTitle title={getTitle()} />
         <Outlet />
