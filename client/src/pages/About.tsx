@@ -49,7 +49,7 @@ const About = () => {
         <h3 className="text-[18px] mb-5 text-white">Core Competencies</h3>
         <ul className="grid grid-cols-1 gap-5">
           {skills.map((skill) => (
-            <li className="p-5 bg-onyx rounded-2xl flex flex-col items-center justify-center cursor-pointer">
+            <li className="p-5 bg-onyx rounded-2xl flex flex-col items-center justify-center cursor-pointer" key={skill.id}>
               <div className="w-10 h-10 mb-3">
                 <img
                   className="object-fill"
