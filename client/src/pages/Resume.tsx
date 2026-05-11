@@ -82,6 +82,13 @@ const Resume = () => {
           </li>
         ))}
       </ul>
+
+      <div className="resume_skill">
+        <h3 className="text-white-2 text-2xl mb-5">My Skills</h3>
+        <div className="relative py-8 px-6 bg-gradient-border-onyx rounded-[14px] shadow-[0_16px_30px] z-[1] before:content-[''] before:absolute before:inset-px before:bg-gradient-jet before:z-[-1] before:rounded-[14px]">
+          1111
+        </div>
+      </div>
     </div>
   );
 };
